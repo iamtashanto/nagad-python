@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+vendor/
+target/
+/composer.lock
